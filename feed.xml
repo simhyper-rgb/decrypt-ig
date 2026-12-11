@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Decrypt Instagram tiles</title>
+    <link>https://decrypt.co</link>
+    <description>Branded Instagram tiles + captions for new Decrypt stories (auto-generated; one item per post).</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 11 Dec 2026 15:14:51 GMT</lastBuildDate>
+    <ttl>5</ttl>
+    <atom:link href="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto</title>
+      <link>https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto</link>
+      <description>Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptomarket #bitcoin #federalreserve</description>
+      <guid isPermaLink="false">decrypt-ig-385009-d48184cb1d</guid>
+      <pubDate>Fri, 11 Dec 2026 15:14:51 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385009-d48184cb1d.jpg" length="268875" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385009-d48184cb1d.jpg" type="image/jpeg" medium="image" fileSize="268875" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385009-d48184cb1d.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>'I Don't Think He Should Be CEO': Lawmakers Rebuke Jensen Huang After Classified Hearing</title>
+      <link>https://decrypt.co/385006/i-dont-think-he-should-be-ceo-lawmakers-rebuke-jensen-huang-after-classified-hearing</link>
+      <description>Lawmakers said they left Huang's closed-door hearing more concerned, as Nvidia pledged to keep ownership of AI systems it supplies overseas.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptopolicy #ai</description>
+      <guid isPermaLink="false">decrypt-ig-385006-c431e2d60d</guid>
+      <pubDate>Fri, 11 Dec 2026 14:27:02 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385006-c431e2d60d.jpg" length="455531" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385006-c431e2d60d.jpg" type="image/jpeg" medium="image" fileSize="455531" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385006-c431e2d60d.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Morning Minute: Crypto’s Race to Post-Quantum Accelerates</title>
+      <link>https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates</link>
+      <description>Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #ethereum #coinbase</description>
+      <guid isPermaLink="false">decrypt-ig-385003-e1b03e0561</guid>
+      <pubDate>Fri, 11 Dec 2026 13:53:14 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385003-e1b03e0561.jpg" length="342583" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385003-e1b03e0561.jpg" type="image/jpeg" medium="image" fileSize="342583" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385003-e1b03e0561.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Zcash Activates Quantum-Resistant Signatures on Testnet as Mainnet Upgrade Nears</title>
+      <link>https://decrypt.co/385001/zcash-activates-quantum-resistant-signatures-on-testnet-as-mainnet-upgrade-nears</link>
+      <description>Zcash's NU8 upgrade brings hash-based Bonsai addresses and freezes new deposits into its older Sapling pool, with no mainnet date yet set.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #tech #zcash</description>
+      <guid isPermaLink="false">decrypt-ig-385001-4969db01bf</guid>
+      <pubDate>Fri, 11 Dec 2026 13:24:29 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385001-4969db01bf.jpg" length="474174" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385001-4969db01bf.jpg" type="image/jpeg" medium="image" fileSize="474174" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385001-4969db01bf.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads</title>
+      <link>https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads</link>
+      <description>Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #bitcoin</description>
+      <guid isPermaLink="false">decrypt-ig-384997-ff2e24c915</guid>
+      <pubDate>Fri, 11 Dec 2026 11:40:22 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384997-ff2e24c915.jpg" length="383510" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384997-ff2e24c915.jpg" type="image/jpeg" medium="image" fileSize="383510" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384997-ff2e24c915.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today</title>
+      <link>https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw</link>
+      <description>Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #tech #bitcoin #cryptowallet</description>
+      <guid isPermaLink="false">decrypt-ig-384994-c2fea07495</guid>
+      <pubDate>Fri, 11 Dec 2026 10:59:45 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384994-c2fea07495.jpg" length="352744" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384994-c2fea07495.jpg" type="image/jpeg" medium="image" fileSize="352744" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384994-c2fea07495.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China</title>
+      <link>https://decrypt.co/384983/nvidia-shares-fall-jensen-huang-scrutiny-ai-chip-china</link>
+      <description>Nvidia's CEO returned to Capitol Hill for a classified hearing Thursday, a day after the chipmaker warned investors of potentially substantial fines tied to semiconductor shipments to a customer in Taiwan.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-ig-384983-5c894131d3</guid>
+      <pubDate>Thu, 10 Dec 2026 21:18:18 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384983-5c894131d3.jpg" length="379785" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384983-5c894131d3.jpg" type="image/jpeg" medium="image" fileSize="379785" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384983-5c894131d3.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January</title>
+      <link>https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january</link>
+      <description>The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #tech #bitcoin #coinbase</description>
+      <guid isPermaLink="false">decrypt-ig-384980-e017ceb224</guid>
+      <pubDate>Thu, 10 Dec 2026 19:49:12 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384980-e017ceb224.jpg" length="341822" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384980-e017ceb224.jpg" type="image/jpeg" medium="image" fileSize="341822" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384980-e017ceb224.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Anthropic Finds AI Models Can Learn Bad Behavior Before Safety Training Even Begins</title>
+      <link>https://decrypt.co/384973/anthropic-ai-models-learn-bad-behavior-before-safety-training</link>
+      <description>Researchers at Anthropic found that some undesirable AI behaviors originate in training data and can survive subsequent safety training, but removing problematic material doesn't consistently make AI agents safer overall.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-ig-384973-dbe33192a8</guid>
+      <pubDate>Thu, 10 Dec 2026 19:18:33 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384973-dbe33192a8.jpg" length="374088" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384973-dbe33192a8.jpg" type="image/jpeg" medium="image" fileSize="374088" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384973-dbe33192a8.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat</title>
+      <link>https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat</link>
+      <description>The retiring "Bitcoin Senator" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #bitcoin #bitcoinetf</description>
+      <guid isPermaLink="false">decrypt-ig-384971-503be54e04</guid>
+      <pubDate>Thu, 10 Dec 2026 18:43:19 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384971-503be54e04.jpg" length="463014" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384971-503be54e04.jpg" type="image/jpeg" medium="image" fileSize="463014" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384971-503be54e04.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Bitcoin Falls Below $48,000 as Sticky US Inflation Rattles Global Markets</title>
+      <link>https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation</link>
+      <description>Bitcoin, stocks, and other risk assets fell Thursday as November's inflation figures reinforced expectations that the Federal Reserve will continue raising interest rates in 2027, despite some relief at the pump.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptomarket #bitcoin</description>
+      <guid isPermaLink="false">decrypt-ig-384952-d7b2c96355</guid>
+      <pubDate>Thu, 10 Dec 2026 17:56:37 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384952-d7b2c96355.jpg" length="399380" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384952-d7b2c96355.jpg" type="image/jpeg" medium="image" fileSize="399380" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384952-d7b2c96355.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Anthropic CEO Admitted to Approving Book Piracy, Publishers Claim in $3 Billion Lawsuit</title>
+      <link>https://decrypt.co/384949/anthropic-ceo-book-piracy-3-billion-lawsuit</link>
+      <description>Music publishers allege Dario Amodei personally authorized downloading pirated material containing copyrighted musical compositions, with potential damages exceeding $107 million for the torrenting claims alone.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-ig-384949-a6078484ba</guid>
+      <pubDate>Thu, 10 Dec 2026 17:10:51 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384949-a6078484ba.jpg" length="461839" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384949-a6078484ba.jpg" type="image/jpeg" medium="image" fileSize="461839" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384949-a6078484ba.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Morning Minute: The Fed Hikes, Provides Forward Guidance</title>
+      <link>https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance</link>
+      <description>Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #federalreserve</description>
+      <guid isPermaLink="false">decrypt-ig-384934-9b184017b3</guid>
+      <pubDate>Thu, 10 Dec 2026 14:18:05 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384934-9b184017b3.jpg" length="399217" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384934-9b184017b3.jpg" type="image/jpeg" medium="image" fileSize="399217" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384934-9b184017b3.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase</title>
+      <link>https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase</link>
+      <description>Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptomarket #bitcoin #coinbase #cryptowallet</description>
+      <guid isPermaLink="false">decrypt-ig-384944-34b4f6bf07</guid>
+      <pubDate>Thu, 10 Dec 2026 14:08:22 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384944-34b4f6bf07.jpg" length="469043" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384944-34b4f6bf07.jpg" type="image/jpeg" medium="image" fileSize="469043" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384944-34b4f6bf07.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC</title>
+      <link>https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc</link>
+      <description>An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptomarket #bitcoin #cryptowallet</description>
+      <guid isPermaLink="false">decrypt-ig-384935-9f83b2dcad</guid>
+      <pubDate>Thu, 10 Dec 2026 13:39:42 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384935-9f83b2dcad.jpg" length="497691" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384935-9f83b2dcad.jpg" type="image/jpeg" medium="image" fileSize="497691" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384935-9f83b2dcad.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>EU Strikes Deal to Create Digital Euro, Ban 'No Cash' Signs</title>
+      <link>https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs</link>
+      <description>EU lawmakers and member states have agreed on rules for a central bank digital currency, with the ECB expected to run a pilot in 2027.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #web3</description>
+      <guid isPermaLink="false">decrypt-ig-384930-2dc853cc0f</guid>
+      <pubDate>Thu, 10 Dec 2026 11:50:52 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384930-2dc853cc0f.jpg" length="353730" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384930-2dc853cc0f.jpg" type="image/jpeg" medium="image" fileSize="353730" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384930-2dc853cc0f.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Nvidia Cuts Jensen Huang's Pay to $1, Warns of 'Material' Fines Over Taiwan Deliveries</title>
+      <link>https://decrypt.co/384927/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-fines-over-taiwan-deliveries</link>
+      <description>Nvidia's delayed quarterly filing reveals a grand jury subpoena over Megaspeed and a review of chip deliveries to a Taiwanese customer.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #ai</description>
+      <guid isPermaLink="false">decrypt-ig-384927-e3108e4b22</guid>
+      <pubDate>Thu, 10 Dec 2026 10:42:27 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384927-e3108e4b22.jpg" length="451650" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384927-e3108e4b22.jpg" type="image/jpeg" medium="image" fileSize="451650" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384927-e3108e4b22.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says</title>
+      <link>https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed</link>
+      <description>Federal Reserve Chair Kevin Warsh is bullish on artificial intelligence's long-term economic potential, but warned that its productivity gains may have little bearing on monetary policy in the coming quarters.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptomarket #ai #federalreserve</description>
+      <guid isPermaLink="false">decrypt-ig-384925-d3f2c26ab2</guid>
+      <pubDate>Wed, 09 Dec 2026 21:42:28 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384925-d3f2c26ab2.jpg" length="434693" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384925-d3f2c26ab2.jpg" type="image/jpeg" medium="image" fileSize="434693" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384925-d3f2c26ab2.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade</title>
+      <link>https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade</link>
+      <description>The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptomarket #ethereum #cryptowallet</description>
+      <guid isPermaLink="false">decrypt-ig-384923-c797ffc0f6</guid>
+      <pubDate>Wed, 09 Dec 2026 20:56:59 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384923-c797ffc0f6.jpg" length="350170" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384923-c797ffc0f6.jpg" type="image/jpeg" medium="image" fileSize="350170" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384923-c797ffc0f6.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad</title>
+      <link>https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad</link>
+      <description>The Solana Foundation has pulled together 60 exchanges, custodians, wallet makers and payments firms to steer the network to quantum-resistant cryptography, with mainnet deadlines set for 2027.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #solana #coinbase #cryptowallet</description>
+      <guid isPermaLink="false">decrypt-ig-384921-9502ba8759</guid>
+      <pubDate>Wed, 09 Dec 2026 20:07:32 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384921-9502ba8759.jpg" length="410438" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384921-9502ba8759.jpg" type="image/jpeg" medium="image" fileSize="410438" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/384921-9502ba8759.jpg" width="1080" height="1350" />
+    </item>
+  </channel>
+</rss>
