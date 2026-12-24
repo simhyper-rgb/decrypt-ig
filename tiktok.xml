@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Decrypt TikTok picks</title>
+    <link>https://decrypt.co</link>
+    <description>Decrypt stories picked for TikTok (2-3 a day, rule-based): tile + caption, title max 90 chars.</description>
+    <language>en</language>
+    <lastBuildDate>Thu, 24 Dec 2026 20:54:48 GMT</lastBuildDate>
+    <ttl>5</ttl>
+    <atom:link href="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiktok.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Best AI Large Language Models of 2026</title>
+      <link>https://decrypt.co/385403/best-ai-large-language-models-2026</link>
+      <description>From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385403-acd1658893</guid>
+      <pubDate>Thu, 24 Dec 2026 20:54:48 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385403-acd1658893.jpg" length="394732" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385403-acd1658893.jpg" type="image/jpeg" medium="image" fileSize="394732" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385403-acd1658893.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Decrypt's Top 10 WTF Moments in Crypto and Tech 2026</title>
+      <link>https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026</link>
+      <description>From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #bitcoin #ai</description>
+      <guid isPermaLink="false">decrypt-tt-385282-d85bbe3c0f</guid>
+      <pubDate>Thu, 24 Dec 2026 16:21:54 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385282-d85bbe3c0f.jpg" length="493742" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385282-d85bbe3c0f.jpg" type="image/jpeg" medium="image" fileSize="493742" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385282-d85bbe3c0f.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market</title>
+      <link>https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market</link>
+      <description>Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #solana #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385516-e0eb611cd1</guid>
+      <pubDate>Thu, 24 Dec 2026 16:17:27 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385516-e0eb611cd1.jpg" length="392682" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385516-e0eb611cd1.jpg" type="image/jpeg" medium="image" fileSize="392682" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385516-e0eb611cd1.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats</title>
+      <link>https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats</link>
+      <description>Ethereum's developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ethereum #ai</description>
+      <guid isPermaLink="false">decrypt-tt-385622-94665fe9ae</guid>
+      <pubDate>Wed, 23 Dec 2026 21:59:43 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385622-94665fe9ae.jpg" length="510298" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385622-94665fe9ae.jpg" type="image/jpeg" medium="image" fileSize="510298" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385622-94665fe9ae.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors</title>
+      <link>https://decrypt.co/385031/the-year-in-bitcoin-2026-war-and-cryptography-threats-scare-investors</link>
+      <description>Bitcoin tumbled over the course of the year after war, rising rates, and AI-driven cryptography fears rattled investors.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #bitcoin #ai</description>
+      <guid isPermaLink="false">decrypt-tt-385031-23db9b9935</guid>
+      <pubDate>Wed, 23 Dec 2026 21:55:06 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385031-23db9b9935.jpg" length="433029" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385031-23db9b9935.jpg" type="image/jpeg" medium="image" fileSize="433029" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385031-23db9b9935.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'</title>
+      <link>https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever</link>
+      <description>Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #zcash</description>
+      <guid isPermaLink="false">decrypt-tt-385630-38da0fdfe4</guid>
+      <pubDate>Wed, 23 Dec 2026 15:41:47 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385630-38da0fdfe4.jpg" length="433973" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385630-38da0fdfe4.jpg" type="image/jpeg" medium="image" fileSize="433973" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385630-38da0fdfe4.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Welcome to The Trenches: Decrypt and Phantom's New Meme Coin Situation Room</title>
+      <link>https://decrypt.co/385612/welcome-to-the-trenches-decrypt-and-phantoms-new-meme-coin-situation-room</link>
+      <description>Live prices, launches and where the money's moving across Solana, Robinhood Chain and Arc. The Trenches is open, brought to you by Phantom.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #memecoin #solana #robinhood</description>
+      <guid isPermaLink="false">decrypt-tt-385612-41c76a2531</guid>
+      <pubDate>Wed, 23 Dec 2026 15:37:10 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385612-41c76a2531.jpg" length="320620" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385612-41c76a2531.jpg" type="image/jpeg" medium="image" fileSize="320620" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385612-41c76a2531.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Five of the Best-Performing Crypto Stocks of 2026</title>
+      <link>https://decrypt.co/385506/five-best-performing-crypto-stocks-2026</link>
+      <description>Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyond traditional Bitcoin mining.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #bitcoin #ai</description>
+      <guid isPermaLink="false">decrypt-tt-385506-f3fb13a073</guid>
+      <pubDate>Tue, 22 Dec 2026 19:07:49 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385506-f3fb13a073.jpg" length="386420" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385506-f3fb13a073.jpg" type="image/jpeg" medium="image" fileSize="386420" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385506-f3fb13a073.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Decrypt’s Emerging Tech Trend of the Year 2026: Agentic AI</title>
+      <link>https://decrypt.co/385281/decrypt-emerging-tech-trend-2026-agentic-ai</link>
+      <description>OpenClaw and Hermes helped turn autonomous AI assistants into a global phenomenon in 2026, pushing tech giants to rethink how people interact with software, the internet, and even digital money.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385281-04d784bdb3</guid>
+      <pubDate>Tue, 22 Dec 2026 18:14:55 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385281-04d784bdb3.jpg" length="383004" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385281-04d784bdb3.jpg" type="image/jpeg" medium="image" fileSize="383004" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385281-04d784bdb3.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet</title>
+      <link>https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet</link>
+      <description>The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #web3</description>
+      <guid isPermaLink="false">decrypt-tt-385607-9aabd86b46</guid>
+      <pubDate>Tue, 22 Dec 2026 16:07:01 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385607-9aabd86b46.jpg" length="287198" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385607-9aabd86b46.jpg" type="image/jpeg" medium="image" fileSize="287198" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385607-9aabd86b46.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K</title>
+      <link>https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k</link>
+      <description>Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptomarket #bitcoin</description>
+      <guid isPermaLink="false">decrypt-tt-385608-29e41bcfdf</guid>
+      <pubDate>Tue, 22 Dec 2026 16:02:00 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385608-29e41bcfdf.jpg" length="447504" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385608-29e41bcfdf.jpg" type="image/jpeg" medium="image" fileSize="447504" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385608-29e41bcfdf.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?</title>
+      <link>https://decrypt.co/385603/morning-minute-tom-lees-bitmine-hits-5-of-ethereum-now-what</link>
+      <description>Tom Lee's Bitmine finally reached his goal of accumulating 5% of the ETH supply. So what is he focused on next?
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #ethereum</description>
+      <guid isPermaLink="false">decrypt-tt-385603-fcfd517706</guid>
+      <pubDate>Tue, 22 Dec 2026 13:15:34 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385603-fcfd517706.jpg" length="375125" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385603-fcfd517706.jpg" type="image/jpeg" medium="image" fileSize="375125" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385603-fcfd517706.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Galaxy Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules</title>
+      <link>https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules</link>
+      <description>The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #cryptoregulation</description>
+      <guid isPermaLink="false">decrypt-tt-385602-68f9eb653a</guid>
+      <pubDate>Tue, 22 Dec 2026 13:01:45 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385602-68f9eb653a.jpg" length="295918" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385602-68f9eb653a.jpg" type="image/jpeg" medium="image" fileSize="295918" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385602-68f9eb653a.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme</title>
+      <link>https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme</link>
+      <description>The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #web3</description>
+      <guid isPermaLink="false">decrypt-tt-385599-54f597410a</guid>
+      <pubDate>Tue, 22 Dec 2026 10:10:34 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385599-54f597410a.jpg" length="385323" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385599-54f597410a.jpg" type="image/jpeg" medium="image" fileSize="385323" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385599-54f597410a.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Top 10 Best-Performing Crypto Assets of 2026</title>
+      <link>https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026</link>
+      <description>Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #bitcoin #ai #zcash</description>
+      <guid isPermaLink="false">decrypt-tt-385515-0f8710f1ea</guid>
+      <pubDate>Mon, 21 Dec 2026 19:06:39 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385515-0f8710f1ea.jpg" length="422631" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385515-0f8710f1ea.jpg" type="image/jpeg" medium="image" fileSize="422631" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385515-0f8710f1ea.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to…</title>
+      <link>https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang</link>
+      <description>From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385280-1ffa8a2fbd</guid>
+      <pubDate>Mon, 21 Dec 2026 17:03:44 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385280-1ffa8a2fbd.jpg" length="378300" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385280-1ffa8a2fbd.jpg" type="image/jpeg" medium="image" fileSize="378300" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385280-1ffa8a2fbd.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase</title>
+      <link>https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase</link>
+      <description>Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #ethereum</description>
+      <guid isPermaLink="false">decrypt-tt-385574-661d98ef56</guid>
+      <pubDate>Mon, 21 Dec 2026 14:34:03 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385574-661d98ef56.jpg" length="355402" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385574-661d98ef56.jpg" type="image/jpeg" medium="image" fileSize="355402" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385574-661d98ef56.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?</title>
+      <link>https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move</link>
+      <description>Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #bitcoin</description>
+      <guid isPermaLink="false">decrypt-tt-385562-f208dc3014</guid>
+      <pubDate>Mon, 21 Dec 2026 13:47:57 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385562-f208dc3014.jpg" length="317763" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385562-f208dc3014.jpg" type="image/jpeg" medium="image" fileSize="317763" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385562-f208dc3014.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase</title>
+      <link>https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase</link>
+      <description>Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #bitcoin</description>
+      <guid isPermaLink="false">decrypt-tt-385569-e9087ae672</guid>
+      <pubDate>Mon, 21 Dec 2026 13:38:42 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385569-e9087ae672.jpg" length="345734" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385569-e9087ae672.jpg" type="image/jpeg" medium="image" fileSize="345734" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385569-e9087ae672.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote</title>
+      <link>https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote</link>
+      <description>Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #cryptoregulation</description>
+      <guid isPermaLink="false">decrypt-tt-385559-0700b3f2c0</guid>
+      <pubDate>Mon, 21 Dec 2026 12:49:52 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385559-0700b3f2c0.jpg" length="497325" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385559-0700b3f2c0.jpg" type="image/jpeg" medium="image" fileSize="497325" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385559-0700b3f2c0.jpg" width="1080" height="1350" />
+    </item>
+  </channel>
+</rss>
