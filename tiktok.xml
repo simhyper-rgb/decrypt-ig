@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Decrypt TikTok picks</title>
+    <link>https://decrypt.co</link>
+    <description>Decrypt stories picked for TikTok (2-3 a day, rule-based): tile + caption, title max 90 chars.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 02 Jan 2027 16:11:23 GMT</lastBuildDate>
+    <ttl>5</ttl>
+    <atom:link href="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiktok.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Post-Quantum Crypto 101: What Every Holder Should Know Heading Into 2027</title>
+      <link>https://decrypt.co/385851/post-quantum-crypto-101-what-every-holder-should-know-2027</link>
+      <description>Exchanges are migrating wallets, Ethereum is planning a quantum-focused upgrade, and Bitcoin developers owe the community proposals by the end of January. Here's what's actually at risk, what's being done, and what holders can do now.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #bitcoin #ethereum</description>
+      <guid isPermaLink="false">decrypt-tt-385851-c209c0c23e</guid>
+      <pubDate>Sat, 02 Jan 2027 16:11:23 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385851-c209c0c23e.jpg" length="289930" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385851-c209c0c23e.jpg" type="image/jpeg" medium="image" fileSize="289930" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385851-c209c0c23e.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Is AI Progress Actually Slowing Down? The Year's Biggest Tech Debate, Explained</title>
+      <link>https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained</link>
+      <description>In 2026, "AI is slowing down" meant three different things: what the models can do, what investors will pay for them, and whether the labs should hit the brakes. Here's where each one stands.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385849-fcbd07a711</guid>
+      <pubDate>Sat, 02 Jan 2027 14:16:26 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385849-fcbd07a711.jpg" length="465769" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385849-fcbd07a711.jpg" type="image/jpeg" medium="image" fileSize="465769" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385849-fcbd07a711.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026</title>
+      <link>https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026</link>
+      <description>From a record-breaking batch of 2009 mining rewards to a miner who once called Craig Wright a fraud, Bitcoin's oldest coins moved at an unusual pace in 2026. Here's who moved, and why it may be happening now.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #bitcoin #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385838-c7ee08610f</guid>
+      <pubDate>Fri, 01 Jan 2027 18:15:59 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385838-c7ee08610f.jpg" length="324876" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385838-c7ee08610f.jpg" type="image/jpeg" medium="image" fileSize="324876" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385838-c7ee08610f.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Is Your Bitcoin Exposed to Quantum Computers? Here's How to Check</title>
+      <link>https://decrypt.co/385787/is-your-bitcoin-exposed-quantum-computers-how-to-check</link>
+      <description>Bitcoin's quantum scare cost holders dearly in December. Learn what's at risk, what isn't, and how to check your own wallet for free.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #bitcoin #cryptowallet</description>
+      <guid isPermaLink="false">decrypt-tt-385787-fbdfd2bd78</guid>
+      <pubDate>Fri, 01 Jan 2027 16:16:58 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385787-fbdfd2bd78.jpg" length="330174" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385787-fbdfd2bd78.jpg" type="image/jpeg" medium="image" fileSize="330174" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385787-fbdfd2bd78.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Crypto Crystal Ball 2027: Can Crypto Make a Comeback?</title>
+      <link>https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback</link>
+      <description>After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptomarket #bitcoin #federalreserve</description>
+      <guid isPermaLink="false">decrypt-tt-385226-8c75bdf49e</guid>
+      <pubDate>Fri, 01 Jan 2027 14:18:37 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385226-8c75bdf49e.jpg" length="369593" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385226-8c75bdf49e.jpg" type="image/jpeg" medium="image" fileSize="369593" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385226-8c75bdf49e.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers</title>
+      <link>https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers</link>
+      <description>In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #bitcoin</description>
+      <guid isPermaLink="false">decrypt-tt-385830-49a8d78dd5</guid>
+      <pubDate>Thu, 31 Dec 2026 18:10:19 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385830-49a8d78dd5.jpg" length="455272" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385830-49a8d78dd5.jpg" type="image/jpeg" medium="image" fileSize="455272" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385830-49a8d78dd5.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>How AI and Quantum Fears Crashed Bitcoin in 2026</title>
+      <link>https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026</link>
+      <description>In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #bitcoin #ai</description>
+      <guid isPermaLink="false">decrypt-tt-385788-4b2a088b90</guid>
+      <pubDate>Thu, 31 Dec 2026 16:09:00 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385788-4b2a088b90.jpg" length="368981" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385788-4b2a088b90.jpg" type="image/jpeg" medium="image" fileSize="368981" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385788-4b2a088b90.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?</title>
+      <link>https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act</link>
+      <description>Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #web3</description>
+      <guid isPermaLink="false">decrypt-tt-385228-640c2680f9</guid>
+      <pubDate>Thu, 31 Dec 2026 14:21:02 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385228-640c2680f9.jpg" length="513595" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385228-640c2680f9.jpg" type="image/jpeg" medium="image" fileSize="513595" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385228-640c2680f9.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers</title>
+      <link>https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals</link>
+      <description>Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385846-01d752def1</guid>
+      <pubDate>Wed, 30 Dec 2026 21:13:05 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385846-01d752def1.jpg" length="308218" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385846-01d752def1.jpg" type="image/jpeg" medium="image" fileSize="308218" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385846-01d752def1.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude</title>
+      <link>https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude</link>
+      <description>An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385827-155aff94df</guid>
+      <pubDate>Wed, 30 Dec 2026 18:51:14 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385827-155aff94df.jpg" length="312091" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385827-155aff94df.jpg" type="image/jpeg" medium="image" fileSize="312091" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385827-155aff94df.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok</title>
+      <link>https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok</link>
+      <description>SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385814-3d82d090aa</guid>
+      <pubDate>Wed, 30 Dec 2026 18:09:25 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385814-3d82d090aa.jpg" length="454536" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385814-3d82d090aa.jpg" type="image/jpeg" medium="image" fileSize="454536" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385814-3d82d090aa.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs</title>
+      <link>https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs</link>
+      <description>The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #ethereum #solana #dogecoin</description>
+      <guid isPermaLink="false">decrypt-tt-385812-67d39ac63c</guid>
+      <pubDate>Wed, 30 Dec 2026 17:10:16 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385812-67d39ac63c.jpg" length="435514" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385812-67d39ac63c.jpg" type="image/jpeg" medium="image" fileSize="435514" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385812-67d39ac63c.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Bug</title>
+      <link>https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug</link>
+      <description>An attacker exploited a bug in the company's Solana deposit software to withdraw the funds, Coinbase says.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #solana #coinbase #cybersecurity</description>
+      <guid isPermaLink="false">decrypt-tt-385809-373786b1ee</guid>
+      <pubDate>Wed, 30 Dec 2026 16:41:53 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385809-373786b1ee.jpg" length="413546" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385809-373786b1ee.jpg" type="image/jpeg" medium="image" fileSize="413546" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385809-373786b1ee.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the…</title>
+      <link>https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits</link>
+      <description>Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #bitcoin #bitcoinetf</description>
+      <guid isPermaLink="false">decrypt-tt-385785-9f9b83ed90</guid>
+      <pubDate>Wed, 30 Dec 2026 11:16:19 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385785-9f9b83ed90.jpg" length="393318" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385785-9f9b83ed90.jpg" type="image/jpeg" medium="image" fileSize="393318" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385785-9f9b83ed90.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say</title>
+      <link>https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss</link>
+      <description>Analytics firm BitOK traced 340 test operations and at least 57 Coinbase accounts behind the Christmas Day exploit. The exchange has not said how much it lost.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #coinbase #cybersecurity</description>
+      <guid isPermaLink="false">decrypt-tt-385765-554a90e607</guid>
+      <pubDate>Tue, 29 Dec 2026 21:43:28 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385765-554a90e607.jpg" length="340129" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385765-554a90e607.jpg" type="image/jpeg" medium="image" fileSize="340129" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385765-554a90e607.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model</title>
+      <link>https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model</link>
+      <description>Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cybersecurity</description>
+      <guid isPermaLink="false">decrypt-tt-385781-539e12e6ef</guid>
+      <pubDate>Tue, 29 Dec 2026 20:54:42 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385781-539e12e6ef.jpg" length="338460" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385781-539e12e6ef.jpg" type="image/jpeg" medium="image" fileSize="338460" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385781-539e12e6ef.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets</title>
+      <link>https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase</link>
+      <description>Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #coinbase #predictionmarkets #cryptoregulation</description>
+      <guid isPermaLink="false">decrypt-tt-385762-8cf0b3d65f</guid>
+      <pubDate>Tue, 29 Dec 2026 20:39:49 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385762-8cf0b3d65f.jpg" length="304351" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385762-8cf0b3d65f.jpg" type="image/jpeg" medium="image" fileSize="304351" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385762-8cf0b3d65f.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>One of the World's Top Bitcoin Mining Nations Is Now Mining for the State</title>
+      <link>https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve</link>
+      <description>Under Kazakhstan's new "strategic mining" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #cryptonews #bitcoin</description>
+      <guid isPermaLink="false">decrypt-tt-385760-3a9a6721be</guid>
+      <pubDate>Tue, 29 Dec 2026 19:19:52 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385760-3a9a6721be.jpg" length="391748" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385760-3a9a6721be.jpg" type="image/jpeg" medium="image" fileSize="391748" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385760-3a9a6721be.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes</title>
+      <link>https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade</link>
+      <description>A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don't know what would apply to losses.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385758-4cd9c99ab8</guid>
+      <pubDate>Tue, 29 Dec 2026 18:33:52 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385758-4cd9c99ab8.jpg" length="310432" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385758-4cd9c99ab8.jpg" type="image/jpeg" medium="image" fileSize="310432" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385758-4cd9c99ab8.jpg" width="1080" height="1350" />
+    </item>
+    <item>
+      <title>Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too</title>
+      <link>https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too</link>
+      <description>Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back.
+
+🔗 Full story at decrypt.co (link in bio)
+
+#crypto #ai #cryptonews</description>
+      <guid isPermaLink="false">decrypt-tt-385755-e5af3ce8c5</guid>
+      <pubDate>Tue, 29 Dec 2026 17:47:09 GMT</pubDate>
+      <enclosure url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385755-e5af3ce8c5.jpg" length="452215" type="image/jpeg" />
+      <media:content url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385755-e5af3ce8c5.jpg" type="image/jpeg" medium="image" fileSize="452215" width="1080" height="1350" />
+      <media:thumbnail url="https://raw.githubusercontent.com/simhyper-rgb/decrypt-ig/main/tiles/385755-e5af3ce8c5.jpg" width="1080" height="1350" />
+    </item>
+  </channel>
+</rss>
